@@ -7,4 +7,6 @@ Simple shell script game
 TODO
 ====
 
-# Rock density control by screen width
+1. Rock density control by screen width
+2. Life pack among rocks!
+
